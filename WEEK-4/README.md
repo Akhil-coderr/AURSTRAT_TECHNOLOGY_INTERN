@@ -2,7 +2,7 @@
 
 ## What This Week Was About
 
-This week I moved from classical ML into deep learning and got introduced to neural networks — how they're structured and how they actually learn from data.
+This week I moved from classical ML into deep learning and got introduced to neural networks, how they're structured and how they actually learn from data.
 
 ## Resources I Used
 
